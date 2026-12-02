@@ -3,18 +3,15 @@
 <pre>
 
  _______________________________________
-/ Anyone who has had a bull by the tail \
-| knows five or six more things than    |
-| someone who hasn't.                   |
-|                                       |
-\ -- Mark Twain                         /
+/ You'll be called to a post requiring  \
+\ ability in handling groups of people. /
  ---------------------------------------
         \   ^__^
-         \  (..)\_______
+         \  (oo)\_______
             (__)\       )\/\
-             -- ||----w |
+             :) ||----w |
                 ||     ||
-nltk score: 0 '(from -100..100) state: 'neutral' eye: .. tongue: --
+nltk score: 32 '(from -100..100) state: 'good' eye: oo tongue: :)
 
 </pre>
 
@@ -83,14 +80,14 @@ My stuff here:
 <tr><td><a href="https://github.com/MoserMichael/flagged-hn">flagged-hn</a></td><td>4</td><td>Python</td><td>crawl hn and build a page containing flagged stories only.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/myenv">myenv</a></td><td>4</td><td>Shell</td><td>my work environment (so i don't have to search for it ;-)</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/opinionated-fortune-cow">opinionated-fortune-cow</a></td><td>4</td><td>Shell</td><td>fortune | cow pipe that runs sentiment analysis on the fortune cookie, in order to determine the mood and expression of the cow</td></tr>
+<tr><td><a href="https://github.com/MoserMichael/vibe-sci-fi">vibe-sci-fi</a></td><td>4</td><td>None</td><td>Vibely-written Sci-Fi novel, written entirely by Claude.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/pprintex">pprintex</a></td><td>3</td><td>Python</td><td>python pretty printer, unlinke pprint it prints out all object field values.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/pythoncourse">pythoncourse</a></td><td>3</td><td>Python</td><td>my notes on teaching the python programming language.</td></tr>
-<tr><td><a href="https://github.com/MoserMichael/vibe-sci-fi">vibe-sci-fi</a></td><td>3</td><td>None</td><td>Vibely-written Sci-Fi novel, written entirely by Claude.</td></tr>
+<tr><td><a href="https://github.com/MoserMichael/tips_on_using_google_ai_mode">tips_on_using_google_ai_mode</a></td><td>3</td><td>Python</td><td>Tips on using google in AI mode, for privacy aware individuals</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/gitblame">gitblame</a></td><td>2</td><td>Vim Script</td><td>minimal vim plugin for working with git; with a focus on git blame and git grep commands</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/gittools">gittools</a></td><td>2</td><td>Python</td><td>get some sense out of the git log for a given repository.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/subb">subb</a></td><td>2</td><td>Python</td><td>a wrapper module for python subprocess</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/teach-your-children-well">teach-your-children-well</a></td><td>2</td><td>HTML</td><td>Telling stories in simple English, so that I have something to tell to my kids during the summer vacation</td></tr>
-<tr><td><a href="https://github.com/MoserMichael/tips_on_using_google_ai_mode">tips_on_using_google_ai_mode</a></td><td>2</td><td>Python</td><td>Tips on using google in AI mode, for privacy aware individuals</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/vimcrypt2">vimcrypt2</a></td><td>2</td><td>Vim Script</td><td>Advanced vim plugin to encrypt files with openssl</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/docker-force-attach">docker-force-attach</a></td><td>1</td><td>Shell</td><td>script to attach shell to running docker container - even if there is no shell in the image</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/dockerdashphp">dockerdashphp</a></td><td>1</td><td>JavaScript</td><td>dashboard/web application for working with docker</td></tr>
@@ -116,14 +113,15 @@ My stuff here:
 <tr><td><a href="https://github.com/MoserMichael/vimcrypt">vimcrypt</a></td><td>0</td><td>Vim script</td><td>my vim plugin for encrypting/decryting text files with openssl</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/visual-python-strace">visual-python-strace</a></td><td>0</td><td>Python</td><td>show a very long stack trace with variable values.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/zipit">zipit</a></td><td>0</td><td>C++</td><td>c++ library for the equivalent of python/haskell zip function</td></tr>
-<tr><th>Total stars:</th><th colspan='2' align='left'> 607 </th></tr>
+<tr><th>Total stars:</th><th colspan='2' align='left'> 609 </th></tr>
 </table>
 <br>
-old_date:  2026-11-20 06:24:12.078123 now: 2026-11-30 07:04:33.574837
-vibe-sci-fi stars changed from: 0 to: 3
+old_date:  2026-11-30 07:04:33.574977 now: 2026-12-02 07:41:07.558663
+vibe-sci-fi stars changed from: 3 to: 4
+tips_on_using_google_ai_mode stars changed from: 2 to: 3
     </pre>
   </td>
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Mon Nov 30 07:05:43 UTC 2026
+Wed Dec  2 07:42:19 UTC 2026
