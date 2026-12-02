@@ -104,6 +104,20 @@ Views:
 		Count: 1 Unique: 1 Url: Google
 		Count: 1 Unique: 1 Url: github.com
 
+repo: jscriptparse views - total: 15 unique:  14
+Views:
+	 2026-11-18 00:00:00+00:00 total: 1 unique: 1
+	 2026-11-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-11-20 00:00:00+00:00 total: 1 unique: 1
+	 2026-11-21 00:00:00+00:00 total: 1 unique: 1
+	 2026-11-22 00:00:00+00:00 total: 3 unique: 3
+	 2026-11-23 00:00:00+00:00 total: 2 unique: 2
+	 2026-11-24 00:00:00+00:00 total: 1 unique: 1
+	 2026-11-25 00:00:00+00:00 total: 2 unique: 2
+	 2026-11-28 00:00:00+00:00 total: 1 unique: 1
+	 2026-11-29 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-01 00:00:00+00:00 total: 1 unique: 1
+
 repo: python-obj-system views - total: 15 unique:  13
 Views:
 	 2026-11-19 00:00:00+00:00 total: 2 unique: 1
@@ -118,19 +132,6 @@ Views:
 	Referrers:
 		Count: 1 Unique: 1 Url: github.com
 
-repo: jscriptparse views - total: 14 unique:  13
-Views:
-	 2026-11-18 00:00:00+00:00 total: 1 unique: 1
-	 2026-11-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-11-20 00:00:00+00:00 total: 1 unique: 1
-	 2026-11-21 00:00:00+00:00 total: 1 unique: 1
-	 2026-11-22 00:00:00+00:00 total: 3 unique: 3
-	 2026-11-23 00:00:00+00:00 total: 2 unique: 2
-	 2026-11-24 00:00:00+00:00 total: 1 unique: 1
-	 2026-11-25 00:00:00+00:00 total: 2 unique: 2
-	 2026-11-28 00:00:00+00:00 total: 1 unique: 1
-	 2026-11-29 00:00:00+00:00 total: 1 unique: 1
-
 repo: kind-helper views - total: 10 unique:  9
 Views:
 	 2026-11-18 00:00:00+00:00 total: 3 unique: 2
@@ -140,7 +141,7 @@ Views:
 	 2026-11-27 00:00:00+00:00 total: 1 unique: 1
 	 2026-11-28 00:00:00+00:00 total: 3 unique: 3
 
-repo: ls-annotations views - total: 9 unique:  9
+repo: ls-annotations views - total: 10 unique:  10
 Views:
 	 2026-11-18 00:00:00+00:00 total: 2 unique: 2
 	 2026-11-20 00:00:00+00:00 total: 1 unique: 1
@@ -148,6 +149,7 @@ Views:
 	 2026-11-26 00:00:00+00:00 total: 1 unique: 1
 	 2026-11-29 00:00:00+00:00 total: 2 unique: 2
 	 2026-11-30 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-01 00:00:00+00:00 total: 1 unique: 1
 	Referrers:
 		Count: 1 Unique: 1 Url: Google
 		Count: 1 Unique: 1 Url: github.com
@@ -223,11 +225,11 @@ Views:
 
 repo: pythonimportplayground views - total: 5 unique:  5
 Views:
-	 2026-11-17 00:00:00+00:00 total: 1 unique: 1
 	 2026-11-22 00:00:00+00:00 total: 1 unique: 1
 	 2026-11-23 00:00:00+00:00 total: 1 unique: 1
 	 2026-11-25 00:00:00+00:00 total: 1 unique: 1
 	 2026-11-27 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-01 00:00:00+00:00 total: 1 unique: 1
 
 repo: teach-your-children-well views - total: 5 unique:  5
 Views:
@@ -370,4 +372,4 @@ repo: rzgrep views - total: 0 unique:  0
 
 
 ***
-Total views: 383
+Total views: 385

@@ -2,16 +2,15 @@
 
 <pre>
 
- _______________________________________
-/ You'll be called to a post requiring  \
-\ ability in handling groups of people. /
- ---------------------------------------
+ ________________________________________
+< You will be surprised by a loud noise. >
+ ----------------------------------------
         \   ^__^
-         \  (oo)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :) ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: 32 '(from -100..100) state: 'good' eye: oo tongue: :)
+nltk score: 23 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -116,12 +115,9 @@ My stuff here:
 <tr><th>Total stars:</th><th colspan='2' align='left'> 609 </th></tr>
 </table>
 <br>
-old_date:  2026-11-30 07:04:33.574977 now: 2026-12-02 07:41:07.558663
-vibe-sci-fi stars changed from: 3 to: 4
-tips_on_using_google_ai_mode stars changed from: 2 to: 3
     </pre>
   </td>
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Wed Dec  2 07:42:19 UTC 2026
+Wed Dec  2 20:47:09 UTC 2026
