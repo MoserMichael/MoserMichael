@@ -2,16 +2,17 @@
 
 <pre>
 
- ________________________________________
-/ Alimony and bribes will engage a large \
-\ share of your wealth.                  /
- ----------------------------------------
+ ______________________________________
+/ Q: How many marketing people does it \
+| take to change a light bulb? A: I'll |
+\ have to get back to you on that.     /
+ --------------------------------------
         \   ^__^
-         \  (OO)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :) ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: 78 '(from -100..100) state: 'very good' eye: OO tongue: :)
+nltk score: 0 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -121,4 +122,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Sat Dec  5 06:47:45 UTC 2026
+Sun Dec  6 06:35:38 UTC 2026
