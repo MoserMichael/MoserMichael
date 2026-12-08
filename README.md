@@ -3,18 +3,15 @@
 <pre>
 
  _______________________________________
-/ I must have a prodigious quantity of  \
-| mind; it takes me as much as a week   |
-| sometimes to make it up.              |
-|                                       |
-\ -- Mark Twain, "The Innocents Abroad" /
+/ You will give someone a piece of your \
+\ mind, which you can ill afford.       /
  ---------------------------------------
         \   ^__^
-         \  (..)\_______
+         \  (!!)\_______
             (__)\       )\/\
-             -- ||----w |
+             :( ||----w |
                 ||     ||
-nltk score: 0 '(from -100..100) state: 'neutral' eye: .. tongue: --
+nltk score: -42 '(from -100..100) state: 'bad' eye: !! tongue: :(
 
 </pre>
 
@@ -124,4 +121,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Mon Dec  7 07:04:58 UTC 2026
+Tue Dec  8 10:21:39 UTC 2026
