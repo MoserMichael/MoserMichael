@@ -2,28 +2,17 @@
 
 <pre>
 
- _________________________________________
-/ Mind! I don't mean to say that I know,  \
-| of my own knowledge, what there is      |
-| particularly dead about a door-nail. I  |
-| might have been inclined, myself, to    |
-| regard a coffin-nail as the deadest     |
-| piece of ironmongery in the trade. But  |
-| the wisdom of our ancestors is in the   |
-| simile; and my unhallowed hands shall   |
-| not disturb it, or the Country's done   |
-| for. You will therefore permit me to    |
-| repeat, emphatically, that Marley was   |
-| as dead as a door-nail.                 |
-|                                         |
-\ -- Charles Dickens, "A Christmas Carol" /
- -----------------------------------------
+ _____________________
+/ Big book, big bore. \
+|                     |
+\ -- Callimachus      /
+ ---------------------
         \   ^__^
-         \  (!!)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :( ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: -46 '(from -100..100) state: 'bad' eye: !! tongue: :(
+nltk score: -25 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -133,4 +122,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Wed Dec  9 10:25:17 UTC 2026
+Thu Dec 10 13:44:45 UTC 2026
