@@ -2,17 +2,15 @@
 
 <pre>
 
- _________________________________________
-/ You are scrupulously honest, frank, and \
-| straightforward. Therefore you have few |
-\ friends.                                /
- -----------------------------------------
+ ___________________________________
+< You will contract a rare disease. >
+ -----------------------------------
         \   ^__^
-         \  (OO)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :) ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: 75 '(from -100..100) state: 'very good' eye: OO tongue: :)
+nltk score: 0 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -117,11 +115,9 @@ My stuff here:
 <tr><th>Total stars:</th><th colspan='2' align='left'> 608 </th></tr>
 </table>
 <br>
-old_date:  2026-12-02 07:41:07.558781 now: 2026-12-17 05:08:49.178527
-duckduckbang stars changed from: 41 to: 40
     </pre>
   </td>
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Thu Dec 17 05:09:57 UTC 2026
+Fri Dec 18 04:36:40 UTC 2026
