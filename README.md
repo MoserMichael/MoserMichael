@@ -2,16 +2,16 @@
 
 <pre>
 
- _____________________________________
-/ Your talents will be recognized and \
-\ suitably rewarded.                  /
- -------------------------------------
+ _______________________________________
+/ Excellent day for putting Slinkies on \
+\ an escalator.                         /
+ ---------------------------------------
         \   ^__^
-         \  (OO)\_______
+         \  (oo)\_______
             (__)\       )\/\
              :) ||----w |
                 ||     ||
-nltk score: 74 '(from -100..100) state: 'very good' eye: OO tongue: :)
+nltk score: 57 '(from -100..100) state: 'good' eye: oo tongue: :)
 
 </pre>
 
@@ -110,15 +110,18 @@ My stuff here:
 <tr><td><a href="https://github.com/MoserMichael/mytranslitru">mytranslitru</a></td><td>0</td><td>TypeScript</td><td>Russian transliteration page with spell checker. Runs entirely locally. No adds.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/pghelp">pghelp</a></td><td>0</td><td>Python</td><td>  python scripts for working with postgress (check if join condition columns are indexed, compare column set of two tables, dump sql query result to json)</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/printb">printb</a></td><td>0</td><td>Python</td><td>Adds bidi aware 'print' and 'input' functions.</td></tr>
+<tr><td><a href="https://github.com/MoserMichael/search-jobs">search-jobs</a></td><td>0</td><td>Python</td><td>vibe coded tool: search for software companies on google map, find positions from the home pages of the listed company.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/vimcrypt">vimcrypt</a></td><td>0</td><td>Vim script</td><td>my vim plugin for encrypting/decryting text files with openssl</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/visual-python-strace">visual-python-strace</a></td><td>0</td><td>Python</td><td>show a very long stack trace with variable values.</td></tr>
 <tr><td><a href="https://github.com/MoserMichael/zipit">zipit</a></td><td>0</td><td>C++</td><td>c++ library for the equivalent of python/haskell zip function</td></tr>
 <tr><th>Total stars:</th><th colspan='2' align='left'> 608 </th></tr>
 </table>
 <br>
+old_date:  2026-12-17 05:08:49.178673 now: 2026-12-22 05:58:43.520626
+search-jobs new project. stars: 0
     </pre>
   </td>
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Mon Dec 21 04:44:00 UTC 2026
+Tue Dec 22 05:59:47 UTC 2026
