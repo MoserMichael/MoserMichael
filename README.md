@@ -2,16 +2,19 @@
 
 <pre>
 
- _______________________________________
-/ Excellent day for putting Slinkies on \
-\ an escalator.                         /
- ---------------------------------------
+ ________________________________________
+/ Reader, suppose you were an idiot. And \
+| suppose you were a member of Congress. |
+| But I repeat myself.                   |
+|                                        |
+\ -- Mark Twain                          /
+ ----------------------------------------
         \   ^__^
-         \  (oo)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :) ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: 57 '(from -100..100) state: 'good' eye: oo tongue: :)
+nltk score: -28 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -117,11 +120,9 @@ My stuff here:
 <tr><th>Total stars:</th><th colspan='2' align='left'> 608 </th></tr>
 </table>
 <br>
-old_date:  2026-12-17 05:08:49.178673 now: 2026-12-22 05:58:43.520626
-search-jobs new project. stars: 0
     </pre>
   </td>
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Tue Dec 22 05:59:47 UTC 2026
+Wed Dec 23 05:21:29 UTC 2026
