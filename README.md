@@ -2,16 +2,18 @@
 
 <pre>
 
- ______________________________________
-/ Lady Luck brings added income today. \
-\ Lady friend takes it away tonight.   /
- --------------------------------------
+ _________________________________________
+/ The human race has one really effective \
+| weapon, and that is laughter.           |
+|                                         |
+\ -- Mark Twain                           /
+ -----------------------------------------
         \   ^__^
          \  (OO)\_______
             (__)\       )\/\
              :) ||----w |
                 ||     ||
-nltk score: 74 '(from -100..100) state: 'very good' eye: OO tongue: :)
+nltk score: 63 '(from -100..100) state: 'very good' eye: OO tongue: :)
 
 </pre>
 
@@ -122,4 +124,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Fri Dec 25 05:10:23 UTC 2026
+Sat Dec 26 05:08:37 UTC 2026
