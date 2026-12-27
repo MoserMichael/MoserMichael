@@ -2,18 +2,17 @@
 
 <pre>
 
- _________________________________________
-/ The human race has one really effective \
-| weapon, and that is laughter.           |
-|                                         |
-\ -- Mark Twain                           /
- -----------------------------------------
+ ______________________________________
+/ Your reasoning is excellent -- it's  \
+| only your basic assumptions that are |
+\ wrong.                               /
+ --------------------------------------
         \   ^__^
-         \  (OO)\_______
+         \  (oo)\_______
             (__)\       )\/\
              :) ||----w |
                 ||     ||
-nltk score: 63 '(from -100..100) state: 'very good' eye: OO tongue: :)
+nltk score: 57 '(from -100..100) state: 'good' eye: oo tongue: :)
 
 </pre>
 
@@ -124,4 +123,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Sat Dec 26 05:08:37 UTC 2026
+Sun Dec 27 04:56:02 UTC 2026
