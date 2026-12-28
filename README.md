@@ -2,17 +2,16 @@
 
 <pre>
 
- ______________________________________
-/ Your reasoning is excellent -- it's  \
-| only your basic assumptions that are |
-\ wrong.                               /
- --------------------------------------
+ _______________________________________
+/ You are a bundle of energy, always on \
+\ the go.                               /
+ ---------------------------------------
         \   ^__^
-         \  (oo)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :) ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: 57 '(from -100..100) state: 'good' eye: oo tongue: :)
+nltk score: 27 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -123,4 +122,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Sun Dec 27 04:56:02 UTC 2026
+Mon Dec 28 05:25:20 UTC 2026
