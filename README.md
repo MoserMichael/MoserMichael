@@ -2,18 +2,17 @@
 
 <pre>
 
- _________________________________________
-/ I do desire we may be better strangers. \
-|                                         |
-| -- William Shakespeare, "As You Like    |
-\ It"                                     /
- -----------------------------------------
+ _______________________________________
+/ Q: What do you have when you have a   \
+| lawyer buried up to his neck in sand? |
+\ A: Not enough sand.                   /
+ ---------------------------------------
         \   ^__^
-         \  (OO)\_______
+         \  (..)\_______
             (__)\       )\/\
-             :) ||----w |
+             -- ||----w |
                 ||     ||
-nltk score: 68 '(from -100..100) state: 'very good' eye: OO tongue: :)
+nltk score: 0 '(from -100..100) state: 'neutral' eye: .. tongue: --
 
 </pre>
 
@@ -124,4 +123,4 @@ My stuff here:
 </table>
 
 [About this page](https://github.com/MoserMichael/MoserMichael/blob/master/ABOUT.md) generated at: 
-Tue Dec 29 06:28:35 UTC 2026
+Wed Dec 30 05:34:38 UTC 2026
