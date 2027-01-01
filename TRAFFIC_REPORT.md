@@ -27,17 +27,51 @@ Views:
 		Count: 19 Unique: 11 Url: Google
 		Count: 1 Unique: 1 Url: github.com
 
-repo: search-jobs views - total: 24 unique:  5
+repo: search-jobs views - total: 27 unique:  5
 Views:
 	 2026-12-21 00:00:00+00:00 total: 11 unique: 2
 	 2026-12-22 00:00:00+00:00 total: 8 unique: 3
 	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-24 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-29 00:00:00+00:00 total: 3 unique: 2
+	 2026-12-30 00:00:00+00:00 total: 3 unique: 1
 	Referrers:
-		Count: 10 Unique: 2 Url: github.com
+		Count: 13 Unique: 2 Url: github.com
 		Count: 3 Unique: 1 Url: linkedin.com
 		Count: 1 Unique: 1 Url: com.linkedin.android
+
+repo: duckduckbang views - total: 24 unique:  23
+Views:
+	 2026-12-17 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-18 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-20 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-21 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-22 00:00:00+00:00 total: 4 unique: 4
+	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-24 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-29 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-30 00:00:00+00:00 total: 5 unique: 4
+	Referrers:
+		Count: 2 Unique: 2 Url: github.com
+
+repo: python-obj-system views - total: 24 unique:  23
+Views:
+	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-20 00:00:00+00:00 total: 2 unique: 1
+	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-22 00:00:00+00:00 total: 6 unique: 6
+	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-24 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-25 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-26 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-29 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-30 00:00:00+00:00 total: 5 unique: 5
+	Referrers:
+		Count: 1 Unique: 1 Url: app.raindrop.io
+		Count: 1 Unique: 1 Url: github.com
 
 repo: pyasmtool views - total: 23 unique:  19
 Views:
@@ -55,9 +89,8 @@ Views:
 	Referrers:
 		Count: 1 Unique: 1 Url: github.com
 
-repo: s9k views - total: 23 unique:  7
+repo: s9k views - total: 22 unique:  7
 Views:
-	 2026-12-16 00:00:00+00:00 total: 3 unique: 3
 	 2026-12-17 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-22 00:00:00+00:00 total: 1 unique: 1
@@ -68,29 +101,12 @@ Views:
 	 2026-12-27 00:00:00+00:00 total: 4 unique: 4
 	 2026-12-28 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-29 00:00:00+00:00 total: 2 unique: 1
+	 2026-12-30 00:00:00+00:00 total: 2 unique: 1
 	Referrers:
 		Count: 1 Unique: 1 Url: github.com
 
-repo: python-obj-system views - total: 21 unique:  20
+repo: MoserMichael views - total: 18 unique:  12
 Views:
-	 2026-12-17 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-20 00:00:00+00:00 total: 2 unique: 1
-	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-22 00:00:00+00:00 total: 6 unique: 6
-	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-24 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-25 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-26 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-29 00:00:00+00:00 total: 2 unique: 2
-	Referrers:
-		Count: 1 Unique: 1 Url: app.raindrop.io
-		Count: 1 Unique: 1 Url: github.com
-
-repo: MoserMichael views - total: 20 unique:  13
-Views:
-	 2026-12-16 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-19 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-22 00:00:00+00:00 total: 1 unique: 1
@@ -101,26 +117,10 @@ Views:
 	 2026-12-28 00:00:00+00:00 total: 2 unique: 1
 	 2026-12-29 00:00:00+00:00 total: 3 unique: 3
 	Referrers:
-		Count: 9 Unique: 2 Url: github.com
-
-repo: duckduckbang views - total: 19 unique:  19
-Views:
-	 2026-12-17 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-18 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-20 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-21 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-22 00:00:00+00:00 total: 4 unique: 4
-	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-24 00:00:00+00:00 total: 2 unique: 2
-	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-29 00:00:00+00:00 total: 2 unique: 2
-	Referrers:
-		Count: 2 Unique: 2 Url: github.com
+		Count: 7 Unique: 1 Url: github.com
 
 repo: cppcombinator views - total: 16 unique:  14
 Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-17 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-22 00:00:00+00:00 total: 5 unique: 3
@@ -129,13 +129,13 @@ Views:
 	 2026-12-26 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-28 00:00:00+00:00 total: 3 unique: 3
+	 2026-12-30 00:00:00+00:00 total: 1 unique: 1
 	Referrers:
 		Count: 3 Unique: 1 Url: github.com
 		Count: 1 Unique: 1 Url: search.brave.com
 
 repo: jscriptparse views - total: 16 unique:  16
 Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-19 00:00:00+00:00 total: 3 unique: 3
 	 2026-12-20 00:00:00+00:00 total: 2 unique: 2
@@ -145,10 +145,10 @@ Views:
 	 2026-12-25 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-26 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-29 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-30 00:00:00+00:00 total: 1 unique: 1
 
-repo: ls-annotations views - total: 14 unique:  14
+repo: ls-annotations views - total: 12 unique:  12
 Views:
-	 2026-12-17 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-18 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-19 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-20 00:00:00+00:00 total: 1 unique: 1
@@ -157,9 +157,8 @@ Views:
 	 2026-12-26 00:00:00+00:00 total: 3 unique: 3
 	 2026-12-29 00:00:00+00:00 total: 1 unique: 1
 
-repo: my-notes views - total: 14 unique:  13
+repo: my-notes views - total: 12 unique:  12
 Views:
-	 2026-12-16 00:00:00+00:00 total: 2 unique: 1
 	 2026-12-18 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-19 00:00:00+00:00 total: 3 unique: 3
 	 2026-12-22 00:00:00+00:00 total: 2 unique: 2
@@ -168,20 +167,19 @@ Views:
 	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
 	Referrers:
 		Count: 1 Unique: 1 Url: Baidu
-		Count: 1 Unique: 1 Url: github.com
 
-repo: teach-your-children-well views - total: 11 unique:  8
+repo: dockerdashphp views - total: 9 unique:  8
 Views:
-	 2026-12-16 00:00:00+00:00 total: 3 unique: 2
-	 2026-12-17 00:00:00+00:00 total: 2 unique: 1
-	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-24 00:00:00+00:00 total: 3 unique: 2
+	 2026-12-17 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-23 00:00:00+00:00 total: 3 unique: 2
+	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-26 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-30 00:00:00+00:00 total: 1 unique: 1
 
-repo: cstuff views - total: 9 unique:  9
+repo: cstuff views - total: 8 unique:  8
 Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-17 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-20 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
@@ -194,19 +192,24 @@ Views:
 		Count: 1 Unique: 1 Url: Google
 		Count: 1 Unique: 1 Url: github.com
 
-repo: dockerdashphp views - total: 9 unique:  8
+repo: kind-helper views - total: 8 unique:  8
 Views:
-	 2026-12-17 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-23 00:00:00+00:00 total: 3 unique: 2
-	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-26 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-19 00:00:00+00:00 total: 3 unique: 3
+	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-22 00:00:00+00:00 total: 2 unique: 2
 	 2026-12-30 00:00:00+00:00 total: 1 unique: 1
 
-repo: vibe-sci-fi views - total: 9 unique:  7
+repo: teach-your-children-well views - total: 8 unique:  6
 Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-17 00:00:00+00:00 total: 2 unique: 1
+	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-24 00:00:00+00:00 total: 3 unique: 2
+
+repo: vibe-sci-fi views - total: 8 unique:  6
+Views:
 	 2026-12-23 00:00:00+00:00 total: 4 unique: 2
 	 2026-12-27 00:00:00+00:00 total: 3 unique: 3
 	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
@@ -225,19 +228,14 @@ Views:
 	Referrers:
 		Count: 2 Unique: 1 Url: pypi.org
 
-repo: kind-helper views - total: 7 unique:  7
+repo: pythonimportplayground views - total: 7 unique:  7
 Views:
-	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-19 00:00:00+00:00 total: 3 unique: 3
-	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-22 00:00:00+00:00 total: 2 unique: 2
-
-repo: githubapitools views - total: 5 unique:  5
-Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-20 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-20 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-22 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-24 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-30 00:00:00+00:00 total: 2 unique: 2
 
 repo: jpa-enc-converter views - total: 5 unique:  5
 Views:
@@ -252,19 +250,20 @@ Views:
 	 2026-12-24 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-27 00:00:00+00:00 total: 2 unique: 1
 
-repo: pythonimportplayground views - total: 5 unique:  5
-Views:
-	 2026-12-20 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-22 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-24 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
-
 repo: roget-thesaurus-parser views - total: 5 unique:  5
 Views:
 	 2026-12-21 00:00:00+00:00 total: 3 unique: 3
 	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+
+repo: vimcrypt2 views - total: 5 unique:  3
+Views:
+	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-30 00:00:00+00:00 total: 2 unique: 1
+	Referrers:
+		Count: 3 Unique: 1 Url: github.com
 
 repo: flagged-hn views - total: 4 unique:  4
 Views:
@@ -272,12 +271,11 @@ Views:
 	 2026-12-20 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-22 00:00:00+00:00 total: 1 unique: 1
 
-repo: myenv views - total: 4 unique:  4
+repo: githubapitools views - total: 4 unique:  4
 Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-20 00:00:00+00:00 total: 2 unique: 2
+	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
 
 repo: pygamewrap views - total: 4 unique:  4
 Views:
@@ -285,6 +283,12 @@ Views:
 	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-30 00:00:00+00:00 total: 1 unique: 1
+
+repo: vimcrypt views - total: 4 unique:  4
+Views:
+	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-29 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-30 00:00:00+00:00 total: 2 unique: 2
 
 repo: docker-force-attach views - total: 3 unique:  3
 Views:
@@ -295,31 +299,17 @@ Views:
 	 2026-12-21 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-26 00:00:00+00:00 total: 2 unique: 2
 
+repo: myenv views - total: 3 unique:  3
+Views:
+	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
+
 repo: opinionated-fortune-cow views - total: 3 unique:  3
 Views:
 	 2026-12-18 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-20 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-
-repo: pythoncourse views - total: 3 unique:  3
-Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
-
-repo: vimcrypt views - total: 3 unique:  3
-Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-29 00:00:00+00:00 total: 1 unique: 1
-
-repo: vimcrypt2 views - total: 3 unique:  3
-Views:
-	 2026-12-19 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-25 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-	Referrers:
-		Count: 1 Unique: 1 Url: github.com
 
 repo: datahelp views - total: 2 unique:  2
 Views:
@@ -376,16 +366,18 @@ Views:
 	 2026-12-17 00:00:00+00:00 total: 1 unique: 1
 	 2026-12-26 00:00:00+00:00 total: 1 unique: 1
 
-repo: zipit views - total: 2 unique:  2
+repo: pythoncourse views - total: 2 unique:  2
 Views:
-	 2026-12-16 00:00:00+00:00 total: 1 unique: 1
-	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
-	Referrers:
-		Count: 1 Unique: 1 Url: github.com
+	 2026-12-23 00:00:00+00:00 total: 1 unique: 1
+	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
 
 repo: go_pprof_analyse views - total: 1 unique:  1
 Views:
 	 2026-12-22 00:00:00+00:00 total: 1 unique: 1
+
+repo: jq-illustrated views - total: 1 unique:  1
+Views:
+	 2026-12-30 00:00:00+00:00 total: 1 unique: 1
 
 repo: mphelper views - total: 1 unique:  1
 Views:
@@ -399,14 +391,16 @@ repo: subb views - total: 1 unique:  1
 Views:
 	 2026-12-28 00:00:00+00:00 total: 1 unique: 1
 
+repo: zipit views - total: 1 unique:  1
+Views:
+	 2026-12-27 00:00:00+00:00 total: 1 unique: 1
+
 repo: download-artifacts views - total: 0 unique:  0
 
 repo: jobinterviewhomework views - total: 0 unique:  0
-
-repo: jq-illustrated views - total: 0 unique:  0
 
 repo: rzgrep views - total: 0 unique:  0
 
 
 ***
-Total views: 378
+Total views: 380
